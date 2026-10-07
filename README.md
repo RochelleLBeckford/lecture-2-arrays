@@ -43,9 +43,9 @@
 
 ## <p align="center">🔍 Simple Practice: Real-World Thinking in C</p>
 
-- [ ] Before arrays, I had to hardcode evey score: `score1`, `score2`, `score3`. With arrays, I simply say `scores[i]` inside a loop and process any number of values. It turns a chore into a pattern.
+- [ ] Before arrays, I had to hardcode every score: `score1`, `score2`, `score3`. With arrays, I simply say `scores[i]` inside a loop and process any number of values. It turns a chore into a pattern.
 
-- [ ] Strings are a perfect example. I have been using them all along without realizing they are just arrays of characters. When I type `"HI!"`, C stores it as `['H', 'I', '!', '\0']`. Thay final `\0` is like a period at the end of a sentence telling me the string is complete.
+- [ ] Strings are a perfect example. I have been using them all along without realizing they are just arrays of characters. When I type `"HI!"`, C stores it as `['H', 'I', '!', '\0']`. The final `\0` is like a period at the end of a sentence telling me the string is complete.
 
 - [ ] `strlen()` is not magic. It is just a loop that counts characters until it sees that `\0`. Understanding this demystifies the library functions I have been relying on.
 
@@ -172,7 +172,7 @@
         ```
 
 - [ ] <b>Computing String Length</b>:
-    - [ ] Manually counting characters by lookin for `\0`, then using the built-in `stlen()`.
+    - [ ] Manually counting characters by looking for `\0`, then using the built-in `stlen()`.
 
         ```c
         #include <cs50.h>
@@ -273,7 +273,7 @@
 
         int main(int argc, string argv[])
         {
-            if (aargc == 2)
+            if (argc == 2)
             {
                 printf("hello, %s\n", argv[1]);
             }
@@ -322,7 +322,7 @@
 ## <p align="center">✨ Encompassed Technologies</p>
 
 - [ ] <b>C Programming Language:</b>
-    - [ ] The foundation that gives me precise control over how data is stored and accessed in memory. Arrays are on of C's most fundamental data stuctures, teaching me how compilers organize collections of information.
+    - [ ] The foundation that gives me precise control over how data is stored and accessed in memory. Arrays are on of C's most fundamental data structures, teaching me how compilers organize collections of information.
 - [ ] <b>CS50 Library:</b>
     - [ ] Provides `get_string()`, `get_int()`, and the `string` type, making it easy to work with arrays and strings without getting bogged down in low-level pointer mechanics.
 - [ ] <b>Standard Libraries:</b>
